@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sup, I'm MiloVance38739
 
-<!--
-**MiloVance38739/MiloVance38739** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student who big on traveling
 
-Here are some ideas to get you started:
+> Hello, I'm a programmer. Exploring distributed systems. Building things with JavaScript & React. Enjoys anime and philosophy. 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🎯 Interested in debugging and side projects
+- 🔭 Currently building an open-source library
+- 🌱 Learning Latvian and Norwegian
+
+### Beyond code
+
+- Enjoys fermentation and skiing
+- Will happily debate editor themes
+
+### Currently
+
+- 📍 Around Nashville, TN
+- 🧪 Exploring performance
+
+_Have a good one!_
